@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cold Email + Scheduled Follow-ups</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Cold email — send with scheduled follow-ups</h1>
+      <form id="sendForm">
+        <label>To: <input type="email" id="to" required /></label>
+        <label>Subject: <input type="text" id="subject" required /></label>
+        <label>Body: <textarea id="body" rows="6" required></textarea></label>
+
+        <h3>Follow-ups</h3>
+        <div id="followups"></div>
+        <button type="button" id="addFu">Add follow-up</button>
+
+        <div style="margin-top: 12px">
+          <button type="submit">Send main email & schedule</button>
+        </div>
+      </form>
+
+      <hr />
+      <h2>Scheduled follow-ups</h2>
+      <ul id="scheduledList"></ul>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

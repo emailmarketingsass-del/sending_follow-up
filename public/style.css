@@ -1,0 +1,43 @@
+body {
+  font-family: system-ui, sans-serif;
+  padding: 24px;
+  background: #f7f7fb;
+}
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+}
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+input[type="text"],
+input[type="email"],
+textarea,
+input[type="datetime-local"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+.fu {
+  border: 1px dashed #e0e0e0;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+.small {
+  font-size: 0.9em;
+  color: #555;
+}
